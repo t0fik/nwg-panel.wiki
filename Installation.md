@@ -11,7 +11,8 @@ Install `nwg-panel` from AUR. If you'd like to run nwg-panel on a Wayland compos
 - `gtk3`
 - `light` or `brightnessctl`
 - [nwg-icon-picker](https://github.com/nwg-piotr/nwg-icon-picker) [AUR]
-- `pamixer`
+- `pamixer` pre 0.9.7
+- `pactl` tool for 0.9.7 and newer (can be found in `libpulse` package on Arch or `pulseaudio-utils` package on Fedora)
 - `playerctl`
 - `python` (python3)
 - `python-dasbus`
